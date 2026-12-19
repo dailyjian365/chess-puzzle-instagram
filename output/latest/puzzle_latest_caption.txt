@@ -1,6 +1,6 @@
-MATE IN 1 — Intermediate Puzzle
+MATE IN 1 — Beginner Puzzle
 
-White to move. Can you spot the checkmate?
+Black to move. Can you spot the checkmate?
 
 30-second challenge — how fast can you solve it?
 
@@ -11,7 +11,7 @@ Solution will be pinned in the comments!
 .
 .
 
-#logic #chessproblem #thinkingcap #chesscommunity #chesspuzzle #chesschallenge #chessmoves #braingame #brainteaser #checkmate #matein1
-#dailypuzzle #chessnotcheckers #chesstactics #puzzle #chess #learnchess #chesslover #chessboard #strategy #chessmaster #chessisfun
+#brainteaser #chessmaster #thinkingcap #strategy #dailypuzzle #chesslife #puzzle #chesslover #braingame #chessboard #logic
+#chess #chessisfun #chesstactics #chessgame #chessproblem #chessnotcheckers #learnchess #checkmate #chesschallenge #chesspuzzle #matein1
 
 Puzzle from lichess.org (CC0) | @dailymatein1
